@@ -16,6 +16,8 @@ public class GroupRepository(AppDbContext appDbContext, IMapper mapper) : IGroup
             .Include(g => g.Direction)
             .Include(g => g.Course)
             .Include(g => g.Project)
+            .Include(g => g.Students)
+                .ThenInclude(s => s.User)
             .ToListAsync();
 
         return mapper.Map<IEnumerable<GroupDTO>>(groups);
@@ -28,6 +30,8 @@ public class GroupRepository(AppDbContext appDbContext, IMapper mapper) : IGroup
             .Include(g => g.Direction)
             .Include(g => g.Course)
             .Include(g => g.Project)
+            .Include(g => g.Students)
+                .ThenInclude(s => s.User)
             .FirstOrDefaultAsync(g => g.Id == id);
 
         if (group is null)

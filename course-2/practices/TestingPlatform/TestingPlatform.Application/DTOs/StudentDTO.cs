@@ -7,4 +7,5 @@ public class StudentDTO
     public string VkProfileLink { get; set; } = string.Empty;
     public int UserId { get; set; }
     public UserDTO? User { get; set; }
+    public List<GroupDTO> Groups { get; set; } = new();
 }

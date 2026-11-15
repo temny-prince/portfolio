@@ -14,6 +14,12 @@ public class StudentRepository(AppDbContext appDbContext, IMapper mapper) : IStu
         var students = await appDbContext.Students
             .AsNoTracking()
             .Include(s => s.User)
+            .Include(s => s.Groups)
+                .ThenInclude(g => g.Direction)
+            .Include(s => s.Groups)
+                .ThenInclude(g => g.Course)
+            .Include(s => s.Groups)
+                .ThenInclude(g => g.Project)
             .ToListAsync();
 
         return mapper.Map<IEnumerable<StudentDTO>>(students);
@@ -24,6 +30,12 @@ public class StudentRepository(AppDbContext appDbContext, IMapper mapper) : IStu
         var student = await appDbContext.Students
             .AsNoTracking()
             .Include(s => s.User)
+            .Include(s => s.Groups)
+                .ThenInclude(g => g.Direction)
+            .Include(s => s.Groups)
+                .ThenInclude(g => g.Course)
+            .Include(s => s.Groups)
+                .ThenInclude(g => g.Project)
             .FirstOrDefaultAsync(s => s.Id == id);
 
         if (student is null)

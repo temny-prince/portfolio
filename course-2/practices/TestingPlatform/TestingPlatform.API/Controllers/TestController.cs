@@ -12,9 +12,13 @@ namespace TestingPlatform.API.Controllers;
 public class TestsController(ITestRepository testRepository, IMapper mapper) : ControllerBase
 {
     [HttpGet]
-    public async Task<IActionResult> GetTests()
+    public async Task<IActionResult> GetTests([FromQuery] bool? isPublic = null, [FromQuery] List<int>? groupIds = null, [FromQuery] List<int>? studentIds = null)
     {
-        var tests = await testRepository.GetAllAsync();
+        var tests = await testRepository.GetAllAsync(
+            isPublic,
+            groupIds ?? new List<int>(),
+            studentIds ?? new List<int>());
+
         return Ok(mapper.Map<IEnumerable<TestResponse>>(tests));
     }
 
@@ -39,7 +43,12 @@ public class TestsController(ITestRepository testRepository, IMapper mapper) : C
             DurationMinutes = request.DurationMinutes,
             IsPublic = request.IsPublic,
             PassingScore = request.PassingScore,
-            MaxAttempts = request.MaxAttempts
+            MaxAttempts = request.MaxAttempts,
+            Students = new List<StudentDTO>(),
+            Groups = new List<GroupDTO>(),
+            Courses = new List<CourseDTO>(),
+            Projects = new List<ProjectDTO>(),
+            Directions = new List<DirectionDTO>()
         };
 
         var testId = await testRepository.CreateAsync(dto);
@@ -61,7 +70,12 @@ public class TestsController(ITestRepository testRepository, IMapper mapper) : C
             DurationMinutes = request.DurationMinutes,
             IsPublic = request.IsPublic,
             PassingScore = request.PassingScore,
-            MaxAttempts = request.MaxAttempts
+            MaxAttempts = request.MaxAttempts,
+            Students = new List<StudentDTO>(),
+            Groups = new List<GroupDTO>(),
+            Courses = new List<CourseDTO>(),
+            Projects = new List<ProjectDTO>(),
+            Directions = new List<DirectionDTO>()
         };
 
         await testRepository.UpdateAsync(dto);

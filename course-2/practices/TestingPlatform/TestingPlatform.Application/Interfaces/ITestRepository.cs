@@ -4,7 +4,7 @@ namespace TestingPlatform.Application.Interfaces;
 
 public interface ITestRepository
 {
-    Task<IEnumerable<TestDTO>> GetAllAsync();
+    Task<IEnumerable<TestDTO>> GetAllAsync(bool? IsPublic, List<int> groupsIds, List<int> studentIds);
     Task<TestDTO> GetByIdAsync(int id);
     Task<int> CreateAsync(TestDTO testDto);
     Task UpdateAsync(TestDTO testDto);

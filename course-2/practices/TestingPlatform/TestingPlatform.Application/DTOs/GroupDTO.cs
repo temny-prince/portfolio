@@ -12,4 +12,5 @@ public class GroupDTO
     public DirectionDTO? Direction { get; set; }
     public CourseDTO? Course { get; set; }
     public ProjectDTO? Project { get; set; }
+    public List<StudentDTO> Students { get; set; } = new();
 }
