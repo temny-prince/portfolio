@@ -4,6 +4,7 @@ using TestingPlatform.Application.DTOs;
 using TestingPlatform.Application.Interfaces;
 using TestingPlatform.Domain.Models;
 using TestingPlatform.Infrastruct.Data;
+using TestingPlatform.Infrastruct.Exceptions;
 
 namespace TestingPlatform.Infrastruct.Repositories;
 
@@ -25,7 +26,7 @@ public class DirectionRepository(AppDbContext appDbContext, IMapper mapper) : ID
             .FirstOrDefaultAsync(d => d.Id == id);
 
         if (direction is null)
-            throw new Exception("Направление не найдено.");
+            throw new EntityNotFoundException("Направление не найдено.");
 
         return mapper.Map<DirectionDTO>(direction);
     }
@@ -46,7 +47,7 @@ public class DirectionRepository(AppDbContext appDbContext, IMapper mapper) : ID
             .FirstOrDefaultAsync(d => d.Id == directionDto.Id);
 
         if (direction is null)
-            throw new Exception("Направление не найдено.");
+            throw new EntityNotFoundException("Направление не найдено.");
 
         direction.Name = directionDto.Name;
 
@@ -59,7 +60,7 @@ public class DirectionRepository(AppDbContext appDbContext, IMapper mapper) : ID
             .FirstOrDefaultAsync(d => d.Id == id);
 
         if (direction is null)
-            throw new Exception("Направление не найдено.");
+            throw new EntityNotFoundException("Направление не найдено.");
 
         appDbContext.Directions.Remove(direction);
         await appDbContext.SaveChangesAsync();

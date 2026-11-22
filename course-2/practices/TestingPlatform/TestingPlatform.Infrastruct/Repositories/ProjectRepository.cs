@@ -4,6 +4,7 @@ using TestingPlatform.Application.DTOs;
 using TestingPlatform.Application.Interfaces;
 using TestingPlatform.Domain.Models;
 using TestingPlatform.Infrastruct.Data;
+using TestingPlatform.Infrastruct.Exceptions;
 
 namespace TestingPlatform.Infrastruct.Repositories;
 
@@ -25,7 +26,7 @@ public class ProjectRepository(AppDbContext appDbContext, IMapper mapper) : IPro
             .FirstOrDefaultAsync(p => p.Id == id);
 
         if (project is null)
-            throw new Exception("Проект не найден.");
+            throw new EntityNotFoundException("Проект не найден.");
 
         return mapper.Map<ProjectDTO>(project);
     }
@@ -46,7 +47,7 @@ public class ProjectRepository(AppDbContext appDbContext, IMapper mapper) : IPro
             .FirstOrDefaultAsync(p => p.Id == projectDto.Id);
 
         if (project is null)
-            throw new Exception("Проект не найден.");
+            throw new EntityNotFoundException("Проект не найден.");
 
         project.Name = projectDto.Name;
 
@@ -59,7 +60,7 @@ public class ProjectRepository(AppDbContext appDbContext, IMapper mapper) : IPro
             .FirstOrDefaultAsync(p => p.Id == id);
 
         if (project is null)
-            throw new Exception("Проект не найден.");
+            throw new EntityNotFoundException("Проект не найден.");
 
         appDbContext.Projects.Remove(project);
         await appDbContext.SaveChangesAsync();

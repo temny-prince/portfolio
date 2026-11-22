@@ -4,6 +4,7 @@ using TestingPlatform.Application.DTOs;
 using TestingPlatform.Application.Interfaces;
 using TestingPlatform.Domain.Models;
 using TestingPlatform.Infrastruct.Data;
+using TestingPlatform.Infrastruct.Exceptions;
 
 namespace TestingPlatform.Infrastruct.Repositories;
 
@@ -39,7 +40,7 @@ public class StudentRepository(AppDbContext appDbContext, IMapper mapper) : IStu
             .FirstOrDefaultAsync(s => s.Id == id);
 
         if (student is null)
-            throw new Exception("Студент не найден.");
+            throw new EntityNotFoundException("Студент не найден.");
 
         return mapper.Map<StudentDTO>(student);
     }
@@ -60,7 +61,7 @@ public class StudentRepository(AppDbContext appDbContext, IMapper mapper) : IStu
             .FirstOrDefaultAsync(s => s.Id == studentDto.Id);
 
         if (student is null)
-            throw new Exception("Студент не найден.");
+            throw new EntityNotFoundException("Студент не найден.");
 
         student.Phone = studentDto.Phone;
         student.VkProfileLink = studentDto.VkProfileLink;
@@ -75,7 +76,7 @@ public class StudentRepository(AppDbContext appDbContext, IMapper mapper) : IStu
             .FirstOrDefaultAsync(s => s.Id == id);
 
         if (student is null)
-            throw new Exception("Студент не найден.");
+            throw new EntityNotFoundException("Студент не найден.");
 
         appDbContext.Students.Remove(student);
 

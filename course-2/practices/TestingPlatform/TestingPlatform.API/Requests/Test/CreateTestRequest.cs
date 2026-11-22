@@ -23,4 +23,10 @@ public class CreateTestRequest
     public bool IsPublic { get; set; }
     public int? PassingScore { get; set; }
     public int? MaxAttempts { get; set; }
+
+    public List<int> Students { get; set; } = new();
+    public List<int> Projects { get; set; } = new();
+    public List<int> Courses { get; set; } = new();
+    public List<int> Groups { get; set; } = new();
+    public List<int> Directions { get; set; } = new();
 }

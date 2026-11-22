@@ -4,6 +4,7 @@ using TestingPlatform.Application.DTOs;
 using TestingPlatform.Application.Interfaces;
 using TestingPlatform.Domain.Models;
 using TestingPlatform.Infrastruct.Data;
+using TestingPlatform.Infrastruct.Exceptions;
 
 namespace TestingPlatform.Infrastruct.Repositories;
 
@@ -25,7 +26,7 @@ public class UserRepository(AppDbContext appDbContext, IMapper mapper) : IUserRe
             .FirstOrDefaultAsync(u => u.Id == id);
 
         if (user is null)
-            throw new Exception("Пользователь не найден.");
+            throw new EntityNotFoundException("Пользователь не найден.");
 
         return mapper.Map<UserDTO>(user);
     }
@@ -64,7 +65,7 @@ public class UserRepository(AppDbContext appDbContext, IMapper mapper) : IUserRe
             .FirstOrDefaultAsync(u => u.Id == userDto.Id);
 
         if (user is null)
-            throw new Exception("Пользователь не найден.");
+            throw new EntityNotFoundException("Пользователь не найден.");
 
         var loginExists = await appDbContext.Users
             .AnyAsync(u => u.Id != userDto.Id && u.Login == userDto.Login);
@@ -88,7 +89,7 @@ public class UserRepository(AppDbContext appDbContext, IMapper mapper) : IUserRe
             .FirstOrDefaultAsync(u => u.Id == userDto.Id);
 
         if (user is null)
-            throw new Exception("Пользователь не найден.");
+            throw new EntityNotFoundException("Пользователь не найден.");
 
         if (string.IsNullOrWhiteSpace(password))
             throw new ArgumentException("Пароль обязателен.");
@@ -116,7 +117,7 @@ public class UserRepository(AppDbContext appDbContext, IMapper mapper) : IUserRe
             .FirstOrDefaultAsync(u => u.Id == id);
 
         if (user is null)
-            throw new Exception("Пользователь не найден.");
+            throw new EntityNotFoundException("Пользователь не найден.");
 
         appDbContext.Users.Remove(user);
         await appDbContext.SaveChangesAsync();

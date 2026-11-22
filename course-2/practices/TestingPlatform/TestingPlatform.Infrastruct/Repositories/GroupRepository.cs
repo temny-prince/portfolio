@@ -4,6 +4,7 @@ using TestingPlatform.Application.DTOs;
 using TestingPlatform.Application.Interfaces;
 using TestingPlatform.Domain.Models;
 using TestingPlatform.Infrastruct.Data;
+using TestingPlatform.Infrastruct.Exceptions;
 
 namespace TestingPlatform.Infrastruct.Repositories;
 
@@ -35,7 +36,7 @@ public class GroupRepository(AppDbContext appDbContext, IMapper mapper) : IGroup
             .FirstOrDefaultAsync(g => g.Id == id);
 
         if (group is null)
-            throw new Exception("Группа не найдена.");
+            throw new EntityNotFoundException("Группа не найдена.");
 
         return mapper.Map<GroupDTO>(group);
     }
@@ -56,7 +57,7 @@ public class GroupRepository(AppDbContext appDbContext, IMapper mapper) : IGroup
             .FirstOrDefaultAsync(g => g.Id == groupDto.Id);
 
         if (group is null)
-            throw new Exception("Группа не найдена.");
+            throw new EntityNotFoundException("Группа не найдена.");
 
         group.Name = groupDto.Name;
         group.DirectionId = groupDto.DirectionId;
@@ -72,7 +73,7 @@ public class GroupRepository(AppDbContext appDbContext, IMapper mapper) : IGroup
             .FirstOrDefaultAsync(g => g.Id == id);
 
         if (group is null)
-            throw new Exception("Группа не найдена.");
+            throw new EntityNotFoundException("Группа не найдена.");
 
         appDbContext.Groups.Remove(group);
         await appDbContext.SaveChangesAsync();

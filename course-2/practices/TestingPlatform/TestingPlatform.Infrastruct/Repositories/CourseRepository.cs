@@ -4,6 +4,7 @@ using TestingPlatform.Application.DTOs;
 using TestingPlatform.Application.Interfaces;
 using TestingPlatform.Domain.Models;
 using TestingPlatform.Infrastruct.Data;
+using TestingPlatform.Infrastruct.Exceptions;
 
 namespace TestingPlatform.Infrastruct.Repositories;
 
@@ -25,7 +26,7 @@ public class CourseRepository(AppDbContext appDbContext, IMapper mapper) : ICour
             .FirstOrDefaultAsync(c => c.Id == id);
 
         if (course is null)
-            throw new Exception(" урс не найден.");
+            throw new EntityNotFoundException(" урс не найден.");
 
         return mapper.Map<CourseDTO>(course);
     }
@@ -46,7 +47,7 @@ public class CourseRepository(AppDbContext appDbContext, IMapper mapper) : ICour
             .FirstOrDefaultAsync(c => c.Id == courseDto.Id);
 
         if (course is null)
-            throw new Exception(" урс не найден.");
+            throw new EntityNotFoundException(" урс не найден.");
 
         course.Name = courseDto.Name;
 
@@ -59,7 +60,7 @@ public class CourseRepository(AppDbContext appDbContext, IMapper mapper) : ICour
             .FirstOrDefaultAsync(c => c.Id == id);
 
         if (course is null)
-            throw new Exception(" урс не найден.");
+            throw new EntityNotFoundException(" урс не найден.");
 
         appDbContext.Courses.Remove(course);
         await appDbContext.SaveChangesAsync();

@@ -4,6 +4,7 @@ using TestingPlatform.Application.DTOs;
 using TestingPlatform.Application.Interfaces;
 using TestingPlatform.Domain.Models;
 using TestingPlatform.Infrastruct.Data;
+using TestingPlatform.Infrastruct.Exceptions;
 
 namespace TestingPlatform.Infrastruct.Repositories;
 
@@ -25,7 +26,7 @@ public class AnswerRepository(AppDbContext appDbContext, IMapper mapper) : IAnsw
             .FirstOrDefaultAsync(a => a.Id == id);
 
         if (answer is null)
-            throw new Exception("Ответ не найден.");
+            throw new EntityNotFoundException("Ответ не найден.");
 
         return mapper.Map<AnswerDTO>(answer);
     }
@@ -45,7 +46,7 @@ public class AnswerRepository(AppDbContext appDbContext, IMapper mapper) : IAnsw
         var entity = await appDbContext.Answers.FirstOrDefaultAsync(a => a.Id == answerDto.Id);
 
         if (entity is null)
-            throw new Exception("Ответ не найден.");
+            throw new EntityNotFoundException("Ответ не найден.");
 
         entity.Text = answerDto.Text;
         entity.IsCorrect = answerDto.IsCorrect;
@@ -59,7 +60,7 @@ public class AnswerRepository(AppDbContext appDbContext, IMapper mapper) : IAnsw
         var entity = await appDbContext.Answers.FirstOrDefaultAsync(a => a.Id == id);
 
         if (entity is null)
-            throw new Exception("Ответ не найден.");
+            throw new EntityNotFoundException("Ответ не найден.");
 
         appDbContext.Answers.Remove(entity);
         await appDbContext.SaveChangesAsync();
