@@ -5,10 +5,12 @@ namespace TestingPlatform.API.Middlewares
     public class ExceptionMiddleware
     {
         private readonly RequestDelegate _next;
+        private readonly ILogger<ExceptionMiddleware> _logger;
 
-        public ExceptionMiddleware(RequestDelegate next)
+        public ExceptionMiddleware(RequestDelegate next, ILogger<ExceptionMiddleware> logger)
         {
             _next = next;
+            _logger = logger;
         }
 
         public async Task InvokeAsync(HttpContext context)
@@ -19,18 +21,22 @@ namespace TestingPlatform.API.Middlewares
             }
             catch (InvalidOperationException ex)
             {
+                _logger.LogError(ex, $"Exception: {ex.Message}");
                 await HandleExceptionAsync(context, StatusCodes.Status400BadRequest, ex.Message);
             }
             catch (ArgumentException ex)
             {
+                _logger.LogError(ex, $"Exception: {ex.Message}");
                 await HandleExceptionAsync(context, StatusCodes.Status400BadRequest, ex.Message);
             }
             catch (EntityNotFoundException ex)
             {
+                _logger.LogError(ex, $"Exception: {ex.Message}");
                 await HandleExceptionAsync(context, StatusCodes.Status404NotFound, ex.Message);
             }
-            catch (Exception)
+            catch (Exception ex)
             {
+                _logger.LogError(ex, $"Exception: {ex.Message}");
                 await HandleExceptionAsync(context, StatusCodes.Status500InternalServerError, "internal server error");
             }
         }
