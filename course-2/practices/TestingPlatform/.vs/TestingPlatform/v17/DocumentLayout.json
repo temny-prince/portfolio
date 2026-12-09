@@ -3,6 +3,26 @@
   "WorkspaceRootPath": "C:\\Users\\Artem\\Desktop\\Programming\\git\\portfolio\\course-2\\practices\\TestingPlatform\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{CD33916F-D97E-40B7-B4FB-8A2438AAE018}|TestingPlatform.API\\TestingPlatform.API.csproj|c:\\users\\artem\\desktop\\programming\\git\\portfolio\\course-2\\practices\\testingplatform\\testingplatform.api\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD33916F-D97E-40B7-B4FB-8A2438AAE018}|TestingPlatform.API\\TestingPlatform.API.csproj|solutionrelative:testingplatform.api\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9098EE7-95A3-405C-947F-DC79FF38B1BA}|TestingPlatform.Application\\TestingPlatform.Application.csproj|c:\\users\\artem\\desktop\\programming\\git\\portfolio\\course-2\\practices\\testingplatform\\testingplatform.application\\dtos\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9098EE7-95A3-405C-947F-DC79FF38B1BA}|TestingPlatform.Application\\TestingPlatform.Application.csproj|solutionrelative:testingplatform.application\\dtos\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCE6DB0A-4D51-4D50-B0B5-8D3E297786A1}|TestingPlatform.Infrastruct\\TestingPlatform.Infrastruct.csproj|c:\\users\\artem\\desktop\\programming\\git\\portfolio\\course-2\\practices\\testingplatform\\testingplatform.infrastruct\\mappings\\userprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BCE6DB0A-4D51-4D50-B0B5-8D3E297786A1}|TestingPlatform.Infrastruct\\TestingPlatform.Infrastruct.csproj|solutionrelative:testingplatform.infrastruct\\mappings\\userprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9488DB54-0289-495E-AD7C-0EFDF54F0ADA}|TestingPlatform.Domain\\TestingPlatform.Domain.csproj|c:\\users\\artem\\desktop\\programming\\git\\portfolio\\course-2\\practices\\testingplatform\\testingplatform.domain\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9488DB54-0289-495E-AD7C-0EFDF54F0ADA}|TestingPlatform.Domain\\TestingPlatform.Domain.csproj|solutionrelative:testingplatform.domain\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCE6DB0A-4D51-4D50-B0B5-8D3E297786A1}|TestingPlatform.Infrastruct\\TestingPlatform.Infrastruct.csproj|c:\\users\\artem\\desktop\\programming\\git\\portfolio\\course-2\\practices\\testingplatform\\testingplatform.infrastruct\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BCE6DB0A-4D51-4D50-B0B5-8D3E297786A1}|TestingPlatform.Infrastruct\\TestingPlatform.Infrastruct.csproj|solutionrelative:testingplatform.infrastruct\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{CD33916F-D97E-40B7-B4FB-8A2438AAE018}|TestingPlatform.API\\TestingPlatform.API.csproj|c:\\users\\artem\\desktop\\programming\\git\\portfolio\\course-2\\practices\\testingplatform\\testingplatform.api\\testingplatform.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
       "RelativeMoniker": "D:0:0:{CD33916F-D97E-40B7-B4FB-8A2438AAE018}|TestingPlatform.API\\TestingPlatform.API.csproj|solutionrelative:testingplatform.api\\testingplatform.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
@@ -13,10 +33,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{BCE6DB0A-4D51-4D50-B0B5-8D3E297786A1}|TestingPlatform.Infrastruct\\TestingPlatform.Infrastruct.csproj|c:\\users\\artem\\desktop\\programming\\git\\portfolio\\course-2\\practices\\testingplatform\\testingplatform.infrastruct\\repositories\\testrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{BCE6DB0A-4D51-4D50-B0B5-8D3E297786A1}|TestingPlatform.Infrastruct\\TestingPlatform.Infrastruct.csproj|solutionrelative:testingplatform.infrastruct\\repositories\\testrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BCE6DB0A-4D51-4D50-B0B5-8D3E297786A1}|TestingPlatform.Infrastruct\\TestingPlatform.Infrastruct.csproj|c:\\users\\artem\\desktop\\programming\\git\\portfolio\\course-2\\practices\\testingplatform\\testingplatform.infrastruct\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BCE6DB0A-4D51-4D50-B0B5-8D3E297786A1}|TestingPlatform.Infrastruct\\TestingPlatform.Infrastruct.csproj|solutionrelative:testingplatform.infrastruct\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{BCE6DB0A-4D51-4D50-B0B5-8D3E297786A1}|TestingPlatform.Infrastruct\\TestingPlatform.Infrastruct.csproj|c:\\users\\artem\\desktop\\programming\\git\\portfolio\\course-2\\practices\\testingplatform\\testingplatform.infrastruct\\repositories\\studentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -77,6 +93,90 @@
     {
       "AbsoluteMoniker": "D:0:0:{CD33916F-D97E-40B7-B4FB-8A2438AAE018}|TestingPlatform.API\\TestingPlatform.API.csproj|c:\\users\\artem\\desktop\\programming\\git\\portfolio\\course-2\\practices\\testingplatform\\testingplatform.api\\mappings\\attemptapiprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{CD33916F-D97E-40B7-B4FB-8A2438AAE018}|TestingPlatform.API\\TestingPlatform.API.csproj|solutionrelative:testingplatform.api\\mappings\\attemptapiprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9098EE7-95A3-405C-947F-DC79FF38B1BA}|TestingPlatform.Application\\TestingPlatform.Application.csproj|c:\\users\\artem\\desktop\\programming\\git\\portfolio\\course-2\\practices\\testingplatform\\testingplatform.application\\dtos\\userlogindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9098EE7-95A3-405C-947F-DC79FF38B1BA}|TestingPlatform.Application\\TestingPlatform.Application.csproj|solutionrelative:testingplatform.application\\dtos\\userlogindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9098EE7-95A3-405C-947F-DC79FF38B1BA}|TestingPlatform.Application\\TestingPlatform.Application.csproj|c:\\users\\artem\\desktop\\programming\\git\\portfolio\\course-2\\practices\\testingplatform\\testingplatform.application\\interfaces\\iauthrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9098EE7-95A3-405C-947F-DC79FF38B1BA}|TestingPlatform.Application\\TestingPlatform.Application.csproj|solutionrelative:testingplatform.application\\interfaces\\iauthrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCE6DB0A-4D51-4D50-B0B5-8D3E297786A1}|TestingPlatform.Infrastruct\\TestingPlatform.Infrastruct.csproj|c:\\users\\artem\\desktop\\programming\\git\\portfolio\\course-2\\practices\\testingplatform\\testingplatform.infrastruct\\repositories\\authrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BCE6DB0A-4D51-4D50-B0B5-8D3E297786A1}|TestingPlatform.Infrastruct\\TestingPlatform.Infrastruct.csproj|solutionrelative:testingplatform.infrastruct\\repositories\\authrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD33916F-D97E-40B7-B4FB-8A2438AAE018}|TestingPlatform.API\\TestingPlatform.API.csproj|c:\\users\\artem\\desktop\\programming\\git\\portfolio\\course-2\\practices\\testingplatform\\testingplatform.api\\requests\\auth\\authrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD33916F-D97E-40B7-B4FB-8A2438AAE018}|TestingPlatform.API\\TestingPlatform.API.csproj|solutionrelative:testingplatform.api\\requests\\auth\\authrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD33916F-D97E-40B7-B4FB-8A2438AAE018}|TestingPlatform.API\\TestingPlatform.API.csproj|c:\\users\\artem\\desktop\\programming\\git\\portfolio\\course-2\\practices\\testingplatform\\testingplatform.api\\responses\\auth\\authresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD33916F-D97E-40B7-B4FB-8A2438AAE018}|TestingPlatform.API\\TestingPlatform.API.csproj|solutionrelative:testingplatform.api\\responses\\auth\\authresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD33916F-D97E-40B7-B4FB-8A2438AAE018}|TestingPlatform.API\\TestingPlatform.API.csproj|c:\\users\\artem\\desktop\\programming\\git\\portfolio\\course-2\\practices\\testingplatform\\testingplatform.api\\mappings\\authprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD33916F-D97E-40B7-B4FB-8A2438AAE018}|TestingPlatform.API\\TestingPlatform.API.csproj|solutionrelative:testingplatform.api\\mappings\\authprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD33916F-D97E-40B7-B4FB-8A2438AAE018}|TestingPlatform.API\\TestingPlatform.API.csproj|c:\\users\\artem\\desktop\\programming\\git\\portfolio\\course-2\\practices\\testingplatform\\testingplatform.api\\settings\\jwtsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD33916F-D97E-40B7-B4FB-8A2438AAE018}|TestingPlatform.API\\TestingPlatform.API.csproj|solutionrelative:testingplatform.api\\settings\\jwtsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD33916F-D97E-40B7-B4FB-8A2438AAE018}|TestingPlatform.API\\TestingPlatform.API.csproj|c:\\users\\artem\\desktop\\programming\\git\\portfolio\\course-2\\practices\\testingplatform\\testingplatform.api\\services\\itokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD33916F-D97E-40B7-B4FB-8A2438AAE018}|TestingPlatform.API\\TestingPlatform.API.csproj|solutionrelative:testingplatform.api\\services\\itokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD33916F-D97E-40B7-B4FB-8A2438AAE018}|TestingPlatform.API\\TestingPlatform.API.csproj|c:\\users\\artem\\desktop\\programming\\git\\portfolio\\course-2\\practices\\testingplatform\\testingplatform.api\\services\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD33916F-D97E-40B7-B4FB-8A2438AAE018}|TestingPlatform.API\\TestingPlatform.API.csproj|solutionrelative:testingplatform.api\\services\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD33916F-D97E-40B7-B4FB-8A2438AAE018}|TestingPlatform.API\\TestingPlatform.API.csproj|c:\\users\\artem\\desktop\\programming\\git\\portfolio\\course-2\\practices\\testingplatform\\testingplatform.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD33916F-D97E-40B7-B4FB-8A2438AAE018}|TestingPlatform.API\\TestingPlatform.API.csproj|solutionrelative:testingplatform.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD33916F-D97E-40B7-B4FB-8A2438AAE018}|TestingPlatform.API\\TestingPlatform.API.csproj|c:\\users\\artem\\desktop\\programming\\git\\portfolio\\course-2\\practices\\testingplatform\\testingplatform.api\\controllers\\testcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD33916F-D97E-40B7-B4FB-8A2438AAE018}|TestingPlatform.API\\TestingPlatform.API.csproj|solutionrelative:testingplatform.api\\controllers\\testcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD33916F-D97E-40B7-B4FB-8A2438AAE018}|TestingPlatform.API\\TestingPlatform.API.csproj|c:\\users\\artem\\desktop\\programming\\git\\portfolio\\course-2\\practices\\testingplatform\\testingplatform.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{CD33916F-D97E-40B7-B4FB-8A2438AAE018}|TestingPlatform.API\\TestingPlatform.API.csproj|solutionrelative:testingplatform.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9488DB54-0289-495E-AD7C-0EFDF54F0ADA}|TestingPlatform.Domain\\TestingPlatform.Domain.csproj|c:\\users\\artem\\desktop\\programming\\git\\portfolio\\course-2\\practices\\testingplatform\\testingplatform.domain\\models\\refreshtoken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9488DB54-0289-495E-AD7C-0EFDF54F0ADA}|TestingPlatform.Domain\\TestingPlatform.Domain.csproj|solutionrelative:testingplatform.domain\\models\\refreshtoken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCE6DB0A-4D51-4D50-B0B5-8D3E297786A1}|TestingPlatform.Infrastruct\\TestingPlatform.Infrastruct.csproj|c:\\users\\artem\\desktop\\programming\\git\\portfolio\\course-2\\practices\\testingplatform\\testingplatform.infrastruct\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BCE6DB0A-4D51-4D50-B0B5-8D3E297786A1}|TestingPlatform.Infrastruct\\TestingPlatform.Infrastruct.csproj|solutionrelative:testingplatform.infrastruct\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9098EE7-95A3-405C-947F-DC79FF38B1BA}|TestingPlatform.Application\\TestingPlatform.Application.csproj|c:\\users\\artem\\desktop\\programming\\git\\portfolio\\course-2\\practices\\testingplatform\\testingplatform.application\\dtos\\refreshtokendto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9098EE7-95A3-405C-947F-DC79FF38B1BA}|TestingPlatform.Application\\TestingPlatform.Application.csproj|solutionrelative:testingplatform.application\\dtos\\refreshtokendto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9098EE7-95A3-405C-947F-DC79FF38B1BA}|TestingPlatform.Application\\TestingPlatform.Application.csproj|c:\\users\\artem\\desktop\\programming\\git\\portfolio\\course-2\\practices\\testingplatform\\testingplatform.application\\interfaces\\irefreshtokenrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9098EE7-95A3-405C-947F-DC79FF38B1BA}|TestingPlatform.Application\\TestingPlatform.Application.csproj|solutionrelative:testingplatform.application\\interfaces\\irefreshtokenrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCE6DB0A-4D51-4D50-B0B5-8D3E297786A1}|TestingPlatform.Infrastruct\\TestingPlatform.Infrastruct.csproj|c:\\users\\artem\\desktop\\programming\\git\\portfolio\\course-2\\practices\\testingplatform\\testingplatform.infrastruct\\repositories\\refreshtokenrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BCE6DB0A-4D51-4D50-B0B5-8D3E297786A1}|TestingPlatform.Infrastruct\\TestingPlatform.Infrastruct.csproj|solutionrelative:testingplatform.infrastruct\\repositories\\refreshtokenrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD33916F-D97E-40B7-B4FB-8A2438AAE018}|TestingPlatform.API\\TestingPlatform.API.csproj|c:\\users\\artem\\desktop\\programming\\git\\portfolio\\course-2\\practices\\testingplatform\\testingplatform.api\\constants\\testingplatformclaimtypes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD33916F-D97E-40B7-B4FB-8A2438AAE018}|TestingPlatform.API\\TestingPlatform.API.csproj|solutionrelative:testingplatform.api\\constants\\testingplatformclaimtypes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD33916F-D97E-40B7-B4FB-8A2438AAE018}|TestingPlatform.API\\TestingPlatform.API.csproj|c:\\users\\artem\\desktop\\programming\\git\\portfolio\\course-2\\practices\\testingplatform\\testingplatform.api\\extensions\\httpcontextextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD33916F-D97E-40B7-B4FB-8A2438AAE018}|TestingPlatform.API\\TestingPlatform.API.csproj|solutionrelative:testingplatform.api\\extensions\\httpcontextextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9098EE7-95A3-405C-947F-DC79FF38B1BA}|TestingPlatform.Application\\TestingPlatform.Application.csproj|c:\\users\\artem\\desktop\\programming\\git\\portfolio\\course-2\\practices\\testingplatform\\testingplatform.application\\interfaces\\istudentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9098EE7-95A3-405C-947F-DC79FF38B1BA}|TestingPlatform.Application\\TestingPlatform.Application.csproj|solutionrelative:testingplatform.application\\interfaces\\istudentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9098EE7-95A3-405C-947F-DC79FF38B1BA}|TestingPlatform.Application\\TestingPlatform.Application.csproj|c:\\users\\artem\\desktop\\programming\\git\\portfolio\\course-2\\practices\\testingplatform\\testingplatform.application\\interfaces\\itestrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9098EE7-95A3-405C-947F-DC79FF38B1BA}|TestingPlatform.Application\\TestingPlatform.Application.csproj|solutionrelative:testingplatform.application\\interfaces\\itestrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -86,28 +186,342 @@
       "DocumentGroups": [
         {
           "DockedWidth": 70,
-          "SelectedChildIndex": 4,
+          "SelectedChildIndex": 6,
           "Children": [
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
             },
             {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
               "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "UpdateAttemptRequest.cs",
-              "DocumentMoniker": "C:\\Users\\Artem\\Desktop\\Programming\\git\\portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.API\\Requests\\Attempt\\UpdateAttemptRequest.cs",
-              "RelativeDocumentMoniker": "TestingPlatform.API\\Requests\\Attempt\\UpdateAttemptRequest.cs",
-              "ToolTip": "C:\\Users\\Artem\\Desktop\\Programming\\git\\portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.API\\Requests\\Attempt\\UpdateAttemptRequest.cs",
-              "RelativeToolTip": "TestingPlatform.API\\Requests\\Attempt\\UpdateAttemptRequest.cs",
+              "DocumentIndex": 26,
+              "Title": "AuthRequest.cs",
+              "DocumentMoniker": "C:\\Users\\Artem\\Desktop\\Programming\\git\\portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.API\\Requests\\Auth\\AuthRequest.cs",
+              "RelativeDocumentMoniker": "TestingPlatform.API\\Requests\\Auth\\AuthRequest.cs",
+              "ToolTip": "C:\\Users\\Artem\\Desktop\\Programming\\git\\portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.API\\Requests\\Auth\\AuthRequest.cs",
+              "RelativeToolTip": "TestingPlatform.API\\Requests\\Auth\\AuthRequest.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-29T12:30:36.193Z",
+              "WhenOpened": "2026-12-09T16:20:27.396Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 25,
+              "Title": "AuthRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Artem\\Desktop\\Programming\\git\\portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Infrastruct\\Repositories\\AuthRepository.cs",
+              "RelativeDocumentMoniker": "TestingPlatform.Infrastruct\\Repositories\\AuthRepository.cs",
+              "ToolTip": "C:\\Users\\Artem\\Desktop\\Programming\\git\\portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Infrastruct\\Repositories\\AuthRepository.cs",
+              "RelativeToolTip": "TestingPlatform.Infrastruct\\Repositories\\AuthRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T16:20:23.704Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "IAuthRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Artem\\Desktop\\Programming\\git\\portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Application\\Interfaces\\IAuthRepository.cs",
+              "RelativeDocumentMoniker": "TestingPlatform.Application\\Interfaces\\IAuthRepository.cs",
+              "ToolTip": "C:\\Users\\Artem\\Desktop\\Programming\\git\\portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Application\\Interfaces\\IAuthRepository.cs",
+              "RelativeToolTip": "TestingPlatform.Application\\Interfaces\\IAuthRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T16:20:19.412Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "UserLoginDto.cs",
+              "DocumentMoniker": "C:\\Users\\Artem\\Desktop\\Programming\\git\\portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Application\\DTOs\\UserLoginDto.cs",
+              "RelativeDocumentMoniker": "TestingPlatform.Application\\DTOs\\UserLoginDto.cs",
+              "ToolTip": "C:\\Users\\Artem\\Desktop\\Programming\\git\\portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Application\\DTOs\\UserLoginDto.cs",
+              "RelativeToolTip": "TestingPlatform.Application\\DTOs\\UserLoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T16:20:15.638Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StudentController.cs",
+              "DocumentMoniker": "C:\\Users\\Artem\\Desktop\\Programming\\git\\portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.API\\Controllers\\StudentController.cs",
+              "RelativeDocumentMoniker": "TestingPlatform.API\\Controllers\\StudentController.cs",
+              "ToolTip": "C:\\Users\\Artem\\Desktop\\Programming\\git\\portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.API\\Controllers\\StudentController.cs",
+              "RelativeToolTip": "TestingPlatform.API\\Controllers\\StudentController.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAUwDMAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T17:24:55.026Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "ITestRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Artem\\Desktop\\Programming\\git\\portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Application\\Interfaces\\ITestRepository.cs",
+              "RelativeDocumentMoniker": "TestingPlatform.Application\\Interfaces\\ITestRepository.cs",
+              "ToolTip": "C:\\Users\\Artem\\Desktop\\Programming\\git\\portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Application\\Interfaces\\ITestRepository.cs",
+              "RelativeToolTip": "TestingPlatform.Application\\Interfaces\\ITestRepository.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAEBgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T16:24:48.82Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "IStudentRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Artem\\Desktop\\Programming\\git\\portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Application\\Interfaces\\IStudentRepository.cs",
+              "RelativeDocumentMoniker": "TestingPlatform.Application\\Interfaces\\IStudentRepository.cs",
+              "ToolTip": "C:\\Users\\Artem\\Desktop\\Programming\\git\\portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Application\\Interfaces\\IStudentRepository.cs",
+              "RelativeToolTip": "TestingPlatform.Application\\Interfaces\\IStudentRepository.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAACBiwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T16:24:21.067Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "HttpContextExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\Artem\\Desktop\\Programming\\git\\portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.API\\Extensions\\HttpContextExtensions.cs",
+              "RelativeDocumentMoniker": "TestingPlatform.API\\Extensions\\HttpContextExtensions.cs",
+              "ToolTip": "C:\\Users\\Artem\\Desktop\\Programming\\git\\portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.API\\Extensions\\HttpContextExtensions.cs",
+              "RelativeToolTip": "TestingPlatform.API\\Extensions\\HttpContextExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T16:23:56.119Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "TestingPlatformClaimTypes.cs",
+              "DocumentMoniker": "C:\\Users\\Artem\\Desktop\\Programming\\git\\portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.API\\Constants\\TestingPlatformClaimTypes.cs",
+              "RelativeDocumentMoniker": "TestingPlatform.API\\Constants\\TestingPlatformClaimTypes.cs",
+              "ToolTip": "C:\\Users\\Artem\\Desktop\\Programming\\git\\portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.API\\Constants\\TestingPlatformClaimTypes.cs",
+              "RelativeToolTip": "TestingPlatform.API\\Constants\\TestingPlatformClaimTypes.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T16:23:47.244Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "RefreshTokenRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Artem\\Desktop\\Programming\\git\\portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Infrastruct\\Repositories\\RefreshTokenRepository.cs",
+              "RelativeDocumentMoniker": "TestingPlatform.Infrastruct\\Repositories\\RefreshTokenRepository.cs",
+              "ToolTip": "C:\\Users\\Artem\\Desktop\\Programming\\git\\portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Infrastruct\\Repositories\\RefreshTokenRepository.cs",
+              "RelativeToolTip": "TestingPlatform.Infrastruct\\Repositories\\RefreshTokenRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T16:23:40.51Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "IRefreshTokenRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Artem\\Desktop\\Programming\\git\\portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Application\\Interfaces\\IRefreshTokenRepository.cs",
+              "RelativeDocumentMoniker": "TestingPlatform.Application\\Interfaces\\IRefreshTokenRepository.cs",
+              "ToolTip": "C:\\Users\\Artem\\Desktop\\Programming\\git\\portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Application\\Interfaces\\IRefreshTokenRepository.cs",
+              "RelativeToolTip": "TestingPlatform.Application\\Interfaces\\IRefreshTokenRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T16:23:36.276Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "RefreshTokenDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Artem\\Desktop\\Programming\\git\\portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Application\\DTOs\\RefreshTokenDTO.cs",
+              "RelativeDocumentMoniker": "TestingPlatform.Application\\DTOs\\RefreshTokenDTO.cs",
+              "ToolTip": "C:\\Users\\Artem\\Desktop\\Programming\\git\\portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Application\\DTOs\\RefreshTokenDTO.cs",
+              "RelativeToolTip": "TestingPlatform.Application\\DTOs\\RefreshTokenDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T16:23:32.474Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Artem\\Desktop\\Programming\\git\\portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Infrastruct\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "TestingPlatform.Infrastruct\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\Artem\\Desktop\\Programming\\git\\portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Infrastruct\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "TestingPlatform.Infrastruct\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAABRwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T16:23:26.252Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "RefreshToken.cs",
+              "DocumentMoniker": "C:\\Users\\Artem\\Desktop\\Programming\\git\\portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Domain\\Models\\RefreshToken.cs",
+              "RelativeDocumentMoniker": "TestingPlatform.Domain\\Models\\RefreshToken.cs",
+              "ToolTip": "C:\\Users\\Artem\\Desktop\\Programming\\git\\portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Domain\\Models\\RefreshToken.cs",
+              "RelativeToolTip": "TestingPlatform.Domain\\Models\\RefreshToken.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T16:23:15.929Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Artem\\Desktop\\Programming\\git\\portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.API\\appsettings.json",
+              "RelativeDocumentMoniker": "TestingPlatform.API\\appsettings.json",
+              "ToolTip": "C:\\Users\\Artem\\Desktop\\Programming\\git\\portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.API\\appsettings.json",
+              "RelativeToolTip": "TestingPlatform.API\\appsettings.json",
+              "ViewState": "AgIAAA8AAAAAAAAAAABRwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-09T16:21:22.897Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "TestController.cs",
+              "DocumentMoniker": "C:\\Users\\Artem\\Desktop\\Programming\\git\\portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.API\\Controllers\\TestController.cs",
+              "RelativeDocumentMoniker": "TestingPlatform.API\\Controllers\\TestController.cs",
+              "ToolTip": "C:\\Users\\Artem\\Desktop\\Programming\\git\\portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.API\\Controllers\\TestController.cs",
+              "RelativeToolTip": "TestingPlatform.API\\Controllers\\TestController.cs",
+              "ViewState": "AgIAAJsAAAAAAAAAAEBVwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T16:21:10.41Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\Artem\\Desktop\\Programming\\git\\portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.API\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "TestingPlatform.API\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\Artem\\Desktop\\Programming\\git\\portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.API\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "TestingPlatform.API\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAEwAAAAAAAAAAIBZwFEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T16:20:48.878Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "TokenService.cs",
+              "DocumentMoniker": "C:\\Users\\Artem\\Desktop\\Programming\\git\\portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.API\\Services\\TokenService.cs",
+              "RelativeDocumentMoniker": "TestingPlatform.API\\Services\\TokenService.cs",
+              "ToolTip": "C:\\Users\\Artem\\Desktop\\Programming\\git\\portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.API\\Services\\TokenService.cs",
+              "RelativeToolTip": "TestingPlatform.API\\Services\\TokenService.cs",
+              "ViewState": "AgIAAE4AAAAAAAAAAEBVwFIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T16:20:45.068Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "ITokenService.cs",
+              "DocumentMoniker": "C:\\Users\\Artem\\Desktop\\Programming\\git\\portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.API\\Services\\ITokenService.cs",
+              "RelativeDocumentMoniker": "TestingPlatform.API\\Services\\ITokenService.cs",
+              "ToolTip": "C:\\Users\\Artem\\Desktop\\Programming\\git\\portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.API\\Services\\ITokenService.cs",
+              "RelativeToolTip": "TestingPlatform.API\\Services\\ITokenService.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAIBYwA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T16:20:41.442Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "JwtSettings.cs",
+              "DocumentMoniker": "C:\\Users\\Artem\\Desktop\\Programming\\git\\portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.API\\Settings\\JwtSettings.cs",
+              "RelativeDocumentMoniker": "TestingPlatform.API\\Settings\\JwtSettings.cs",
+              "ToolTip": "C:\\Users\\Artem\\Desktop\\Programming\\git\\portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.API\\Settings\\JwtSettings.cs",
+              "RelativeToolTip": "TestingPlatform.API\\Settings\\JwtSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T16:20:38.388Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "AuthProfile.cs",
+              "DocumentMoniker": "C:\\Users\\Artem\\Desktop\\Programming\\git\\portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.API\\Mappings\\AuthProfile.cs",
+              "RelativeDocumentMoniker": "TestingPlatform.API\\Mappings\\AuthProfile.cs",
+              "ToolTip": "C:\\Users\\Artem\\Desktop\\Programming\\git\\portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.API\\Mappings\\AuthProfile.cs",
+              "RelativeToolTip": "TestingPlatform.API\\Mappings\\AuthProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T16:20:34.982Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "AuthResponse.cs",
+              "DocumentMoniker": "C:\\Users\\Artem\\Desktop\\Programming\\git\\portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.API\\Responses\\Auth\\AuthResponse.cs",
+              "RelativeDocumentMoniker": "TestingPlatform.API\\Responses\\Auth\\AuthResponse.cs",
+              "ToolTip": "C:\\Users\\Artem\\Desktop\\Programming\\git\\portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.API\\Responses\\Auth\\AuthResponse.cs",
+              "RelativeToolTip": "TestingPlatform.API\\Responses\\Auth\\AuthResponse.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAIBYwBAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T16:20:32.024Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UserProfile.cs",
+              "DocumentMoniker": "C:\\Users\\Artem\\Desktop\\Programming\\git\\portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Infrastruct\\Mappings\\UserProfile.cs",
+              "RelativeDocumentMoniker": "TestingPlatform.Infrastruct\\Mappings\\UserProfile.cs",
+              "ToolTip": "C:\\Users\\Artem\\Desktop\\Programming\\git\\portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Infrastruct\\Mappings\\UserProfile.cs",
+              "RelativeToolTip": "TestingPlatform.Infrastruct\\Mappings\\UserProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T17:21:03.682Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UserDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Artem\\Desktop\\Programming\\git\\portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Application\\DTOs\\UserDTO.cs",
+              "RelativeDocumentMoniker": "TestingPlatform.Application\\DTOs\\UserDTO.cs",
+              "ToolTip": "C:\\Users\\Artem\\Desktop\\Programming\\git\\portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Application\\DTOs\\UserDTO.cs",
+              "RelativeToolTip": "TestingPlatform.Application\\DTOs\\UserDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T17:18:18.111Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Artem\\Desktop\\Programming\\git\\portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Domain\\Models\\User.cs",
+              "RelativeDocumentMoniker": "TestingPlatform.Domain\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\Artem\\Desktop\\Programming\\git\\portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Domain\\Models\\User.cs",
+              "RelativeToolTip": "TestingPlatform.Domain\\Models\\User.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAIBYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T17:18:00.924Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
               "Title": "CreateAttemptRequest.cs",
               "DocumentMoniker": "C:\\Users\\Artem\\Desktop\\Programming\\git\\portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.API\\Requests\\Attempt\\CreateAttemptRequest.cs",
               "RelativeDocumentMoniker": "TestingPlatform.API\\Requests\\Attempt\\CreateAttemptRequest.cs",
@@ -115,12 +529,11 @@
               "RelativeToolTip": "TestingPlatform.API\\Requests\\Attempt\\CreateAttemptRequest.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-29T12:30:36.096Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-29T12:30:36.096Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
+              "DocumentIndex": 22,
               "Title": "AttemptApiProfile.cs",
               "DocumentMoniker": "C:\\Users\\Artem\\Desktop\\Programming\\git\\portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.API\\Mappings\\AttemptApiProfile.cs",
               "RelativeDocumentMoniker": "TestingPlatform.API\\Mappings\\AttemptApiProfile.cs",
@@ -128,25 +541,24 @@
               "RelativeToolTip": "TestingPlatform.API\\Mappings\\AttemptApiProfile.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-29T12:31:41.904Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-29T12:31:41.904Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 5,
               "Title": "TestingPlatform.API.csproj",
               "DocumentMoniker": "C:\\Users\\Artem\\Desktop\\Programming\\git\\portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.API\\TestingPlatform.API.csproj",
               "RelativeDocumentMoniker": "TestingPlatform.API\\TestingPlatform.API.csproj",
               "ToolTip": "C:\\Users\\Artem\\Desktop\\Programming\\git\\portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.API\\TestingPlatform.API.csproj",
               "RelativeToolTip": "TestingPlatform.API\\TestingPlatform.API.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAALAAAAAAAAAA==",
+              "ViewState": "AgIAABoAAAAAAAAAAABBwBsAAAALAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
               "WhenOpened": "2026-11-25T18:28:28.626Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 17,
               "Title": "IAttemptRepository.cs",
               "DocumentMoniker": "C:\\Users\\Artem\\Desktop\\Programming\\git\\portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Application\\Interfaces\\IAttemptRepository.cs",
               "RelativeDocumentMoniker": "TestingPlatform.Application\\Interfaces\\IAttemptRepository.cs",
@@ -154,25 +566,48 @@
               "RelativeToolTip": "TestingPlatform.Application\\Interfaces\\IAttemptRepository.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-29T12:30:36.241Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-29T12:30:36.241Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 21,
               "Title": "AttemptController.cs",
               "DocumentMoniker": "C:\\Users\\Artem\\Desktop\\Programming\\git\\portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.API\\Controllers\\AttemptController.cs",
               "RelativeDocumentMoniker": "TestingPlatform.API\\Controllers\\AttemptController.cs",
               "ToolTip": "C:\\Users\\Artem\\Desktop\\Programming\\git\\portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.API\\Controllers\\AttemptController.cs",
               "RelativeToolTip": "TestingPlatform.API\\Controllers\\AttemptController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAACoAAAAAAAAAAABRwC0AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-29T12:31:00.985Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Artem\\Desktop\\Programming\\git\\portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Infrastruct\\Repositories\\UserRepository.cs",
+              "RelativeDocumentMoniker": "TestingPlatform.Infrastruct\\Repositories\\UserRepository.cs",
+              "ToolTip": "C:\\Users\\Artem\\Desktop\\Programming\\git\\portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Infrastruct\\Repositories\\UserRepository.cs",
+              "RelativeToolTip": "TestingPlatform.Infrastruct\\Repositories\\UserRepository.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAiwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T18:10:21.576Z"
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 16,
+              "Title": "UpdateAttemptRequest.cs",
+              "DocumentMoniker": "C:\\Users\\Artem\\Desktop\\Programming\\git\\portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.API\\Requests\\Attempt\\UpdateAttemptRequest.cs",
+              "RelativeDocumentMoniker": "TestingPlatform.API\\Requests\\Attempt\\UpdateAttemptRequest.cs",
+              "ToolTip": "C:\\Users\\Artem\\Desktop\\Programming\\git\\portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.API\\Requests\\Attempt\\UpdateAttemptRequest.cs",
+              "RelativeToolTip": "TestingPlatform.API\\Requests\\Attempt\\UpdateAttemptRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T12:30:36.193Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
               "Title": "AttemptProfile.cs",
               "DocumentMoniker": "C:\\Users\\Artem\\Desktop\\Programming\\git\\portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Infrastruct\\Mappings\\AttemptProfile.cs",
               "RelativeDocumentMoniker": "TestingPlatform.Infrastruct\\Mappings\\AttemptProfile.cs",
@@ -180,12 +615,11 @@
               "RelativeToolTip": "TestingPlatform.Infrastruct\\Mappings\\AttemptProfile.cs",
               "ViewState": "AgIAAAgAAAAAAAAAAEBdwA0AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-29T12:30:45.839Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-29T12:30:45.839Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 19,
               "Title": "AttemptRepository.cs",
               "DocumentMoniker": "C:\\Users\\Artem\\Desktop\\Programming\\git\\portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Infrastruct\\Repositories\\AttemptRepository.cs",
               "RelativeDocumentMoniker": "TestingPlatform.Infrastruct\\Repositories\\AttemptRepository.cs",
@@ -193,12 +627,11 @@
               "RelativeToolTip": "TestingPlatform.Infrastruct\\Repositories\\AttemptRepository.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAHcAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-29T12:30:42.853Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-29T12:30:42.853Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 18,
               "Title": "AttemptDTO.cs",
               "DocumentMoniker": "C:\\Users\\Artem\\Desktop\\Programming\\git\\portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Application\\DTOs\\AttemptDTO.cs",
               "RelativeDocumentMoniker": "TestingPlatform.Application\\DTOs\\AttemptDTO.cs",
@@ -206,37 +639,37 @@
               "RelativeToolTip": "TestingPlatform.Application\\DTOs\\AttemptDTO.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-29T12:30:36.293Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-29T12:30:36.293Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 6,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\Artem\\Desktop\\Programming\\git\\portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.API\\Program.cs",
               "RelativeDocumentMoniker": "TestingPlatform.API\\Program.cs",
               "ToolTip": "C:\\Users\\Artem\\Desktop\\Programming\\git\\portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.API\\Program.cs",
               "RelativeToolTip": "TestingPlatform.API\\Program.cs",
-              "ViewState": "AgIAAEsAAAAAAAAAAIBJwE0AAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAIkAAAAAAAAAAABRwIwAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-25T18:17:16.356Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 8,
               "Title": "StudentRepository.cs",
               "DocumentMoniker": "C:\\Users\\Artem\\Desktop\\Programming\\git\\portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Infrastruct\\Repositories\\StudentRepository.cs",
               "RelativeDocumentMoniker": "TestingPlatform.Infrastruct\\Repositories\\StudentRepository.cs",
               "ToolTip": "C:\\Users\\Artem\\Desktop\\Programming\\git\\portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Infrastruct\\Repositories\\StudentRepository.cs",
               "RelativeToolTip": "TestingPlatform.Infrastruct\\Repositories\\StudentRepository.cs",
-              "ViewState": "AgIAAG8AAAAAAAAAAEBVwAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAIcAAAAAAAAAAEBVwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-25T18:10:27.737Z"
+              "WhenOpened": "2026-11-25T18:10:27.737Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 14,
               "Title": "QuestionRepository.cs",
               "DocumentMoniker": "C:\\Users\\Artem\\Desktop\\Programming\\git\\portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Infrastruct\\Repositories\\QuestionRepository.cs",
               "RelativeDocumentMoniker": "TestingPlatform.Infrastruct\\Repositories\\QuestionRepository.cs",
@@ -248,19 +681,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 7,
               "Title": "TestRepository.cs",
               "DocumentMoniker": "C:\\Users\\Artem\\Desktop\\Programming\\git\\portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Infrastruct\\Repositories\\TestRepository.cs",
               "RelativeDocumentMoniker": "TestingPlatform.Infrastruct\\Repositories\\TestRepository.cs",
               "ToolTip": "C:\\Users\\Artem\\Desktop\\Programming\\git\\portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Infrastruct\\Repositories\\TestRepository.cs",
               "RelativeToolTip": "TestingPlatform.Infrastruct\\Repositories\\TestRepository.cs",
-              "ViewState": "AgIAAI4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAALAAAAAAAAAAAEBVwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-25T18:08:07.261Z"
+              "WhenOpened": "2026-11-25T18:08:07.261Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 9,
               "Title": "GroupRepository.cs",
               "DocumentMoniker": "C:\\Users\\Artem\\Desktop\\Programming\\git\\portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Infrastruct\\Repositories\\GroupRepository.cs",
               "RelativeDocumentMoniker": "TestingPlatform.Infrastruct\\Repositories\\GroupRepository.cs",
@@ -272,7 +706,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 12,
               "Title": "ProjectRepository.cs",
               "DocumentMoniker": "C:\\Users\\Artem\\Desktop\\Programming\\git\\portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Infrastruct\\Repositories\\ProjectRepository.cs",
               "RelativeDocumentMoniker": "TestingPlatform.Infrastruct\\Repositories\\ProjectRepository.cs",
@@ -284,7 +718,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 13,
               "Title": "AnswerRepository.cs",
               "DocumentMoniker": "C:\\Users\\Artem\\Desktop\\Programming\\git\\portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Infrastruct\\Repositories\\AnswerRepository.cs",
               "RelativeDocumentMoniker": "TestingPlatform.Infrastruct\\Repositories\\AnswerRepository.cs",
@@ -296,19 +730,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "UserRepository.cs",
-              "DocumentMoniker": "C:\\Users\\Artem\\Desktop\\Programming\\git\\portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Infrastruct\\Repositories\\UserRepository.cs",
-              "RelativeDocumentMoniker": "TestingPlatform.Infrastruct\\Repositories\\UserRepository.cs",
-              "ToolTip": "C:\\Users\\Artem\\Desktop\\Programming\\git\\portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Infrastruct\\Repositories\\UserRepository.cs",
-              "RelativeToolTip": "TestingPlatform.Infrastruct\\Repositories\\UserRepository.cs",
-              "ViewState": "AgIAAJsAAAAAAAAAAEBVwAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-25T18:10:21.576Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 11,
               "Title": "DirectionRepository.cs",
               "DocumentMoniker": "C:\\Users\\Artem\\Desktop\\Programming\\git\\portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Infrastruct\\Repositories\\DirectionRepository.cs",
               "RelativeDocumentMoniker": "TestingPlatform.Infrastruct\\Repositories\\DirectionRepository.cs",
@@ -320,7 +742,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 10,
               "Title": "CourseRepository.cs",
               "DocumentMoniker": "C:\\Users\\Artem\\Desktop\\Programming\\git\\portfolio\\course-2\\practices\\TestingPlatform\\TestingPlatform.Infrastruct\\Repositories\\CourseRepository.cs",
               "RelativeDocumentMoniker": "TestingPlatform.Infrastruct\\Repositories\\CourseRepository.cs",

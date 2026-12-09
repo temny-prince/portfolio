@@ -1,0 +1,25 @@
+﻿using AutoMapper;
+using Microsoft.AspNetCore.Mvc;
+using TestingPlatform.API.Requests.Auth;
+using TestingPlatform.API.Services;
+using TestingPlatform.Application.DTOs;
+using TestingPlatform.Application.Interfaces;
+
+namespace TestingPlatform.API.Controllers;
+
+[ApiController]
+[Route("api/[controller]")]
+public class AuthController(IAuthRepository authRepository, ITokenService tokenService, IMapper mapper) : ControllerBase
+{
+    [HttpPost]
+    public async Task<IActionResult> Authorize([FromBody] AuthRequest request)
+    {
+        var loginDto = mapper.Map<UserLoginDto>(request);
+        var user = await authRepository.AuthorizeUser(loginDto);
+        var response = mapper.Map<TestingPlatform.API.Responses.Auth.AuthResponse>(user);
+
+        var accessToken = tokenService.CreateAccessToken(response);
+
+        return Ok(accessToken);
+    }
+}

@@ -22,6 +22,7 @@ namespace TestingPlatform.Infrastruct.Data
         public DbSet<UserSelectedOption> UserSelectedOptions => Set<UserSelectedOption>();
         public DbSet<UserTextAnswer> UserTextAnswers => Set<UserTextAnswer>();
         public DbSet<TestResult> TestResults => Set<TestResult>();
+        public DbSet<RefreshToken> RefreshTokens => Set<RefreshToken>();
 
         public DbSet<TestStudent> TestStudents => Set<TestStudent>();
         public DbSet<TestProject> TestProjects => Set<TestProject>();
@@ -32,6 +33,16 @@ namespace TestingPlatform.Infrastruct.Data
         protected override void OnModelCreating(ModelBuilder modelBuilder)
         {
             modelBuilder.ApplyConfigurationsFromAssembly(typeof(AppDbContext).Assembly);
+
+            modelBuilder.Entity<RefreshToken>()
+                .HasIndex(rt => rt.TokenHash)
+                .IsUnique();
+
+            modelBuilder.Entity<RefreshToken>()
+                .HasOne(rt => rt.User)
+                .WithMany(u => u.RefreshTokens)
+                .HasForeignKey(rt => rt.UserId)
+                .OnDelete(DeleteBehavior.Cascade);
 
             base.OnModelCreating(modelBuilder);
         }

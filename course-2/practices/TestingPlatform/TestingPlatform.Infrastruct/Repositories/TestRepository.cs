@@ -13,7 +13,7 @@ public class TestRepository(AppDbContext appDbContext, IMapper mapper, ILogger<T
 {
     public async Task<IEnumerable<TestDTO>> GetAllAsync(bool? isPublic, List<int> groupsIds, List<int> studentIds)
     {
-        logger.LogInformation("Получение списка тестов с фильтрами: isPublic={IsPublic}, groupIdsCount={GroupIdsCount}, studentIdsCount={StudentIdsCount}.", isPublic, groupsIds.Count, studentIds.Count);
+        logger.LogInformation("Получение списка тестов с параметрами: isPublic={IsPublic}, groupIdsCount={GroupIdsCount}, studentIdsCount={StudentIdsCount}.", isPublic, groupsIds.Count, studentIds.Count);
 
         var tests = await appDbContext.Tests
             .AsNoTracking()
@@ -73,7 +73,7 @@ public class TestRepository(AppDbContext appDbContext, IMapper mapper, ILogger<T
         if (test is null)
         {
             logger.LogWarning("Тест с id {TestId} не найден.", id);
-            throw new EntityNotFoundException("Тест не найден");
+            throw new EntityNotFoundException("Тест не найден.");
         }
 
         logger.LogInformation("Тест с id {TestId} успешно найден.", id);
@@ -81,9 +81,47 @@ public class TestRepository(AppDbContext appDbContext, IMapper mapper, ILogger<T
         return mapper.Map<TestDTO>(test);
     }
 
+    public async Task<TestDTO> GetForStudentByIdAsync(int id, int studentId)
+    {
+        logger.LogInformation("Получение теста id={TestId} для студента id={StudentId}.", id, studentId);
+
+        var student = await appDbContext.Students
+            .AsNoTracking()
+            .FirstOrDefaultAsync(s => s.Id == studentId);
+
+        if (student is null)
+            throw new EntityNotFoundException("Студент не найден.");
+
+        var test = await appDbContext.Tests
+            .AsNoTracking()
+            .Include(t => t.Students)
+                .ThenInclude(s => s.User)
+            .Include(t => t.Groups)
+                .ThenInclude(g => g.Direction)
+            .Include(t => t.Groups)
+                .ThenInclude(g => g.Course)
+            .Include(t => t.Groups)
+                .ThenInclude(g => g.Project)
+            .Include(t => t.Courses)
+            .Include(t => t.Projects)
+            .Include(t => t.Directions)
+            .FirstOrDefaultAsync(t => t.Id == id && t.IsPublic);
+
+        if (test is null)
+            throw new EntityNotFoundException("Тест не найден или не доступен студенту.");
+
+        var isAllowed = test.Students.Any(s => s.Id == studentId)
+            || test.Groups.Any(g => g.Students.Any(s => s.Id == studentId));
+
+        if (!isAllowed)
+            throw new InvalidOperationException("Тест не доступен данному студенту.");
+
+        return mapper.Map<TestDTO>(test);
+    }
+
     public async Task<int> CreateAsync(TestDTO testDto)
     {
-        logger.LogInformation("Создание нового теста с заголовком \"{Title}\".", testDto.Title);
+        logger.LogInformation("Создание теста с названием \"{Title}\".", testDto.Title);
 
         var entity = mapper.Map<Test>(testDto);
 

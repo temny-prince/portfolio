@@ -57,6 +57,30 @@ public class StudentRepository(AppDbContext appDbContext, IMapper mapper, ILogge
         return mapper.Map<StudentDTO>(student);
     }
 
+    public async Task<StudentDTO?> GetStudentByUserId(int userId)
+    {
+        logger.LogInformation("Поиск студента по UserId {UserId}.", userId);
+
+        var student = await appDbContext.Students
+            .AsNoTracking()
+            .Include(s => s.User)
+            .Include(s => s.Groups)
+                .ThenInclude(g => g.Direction)
+            .Include(s => s.Groups)
+                .ThenInclude(g => g.Course)
+            .Include(s => s.Groups)
+                .ThenInclude(g => g.Project)
+            .FirstOrDefaultAsync(s => s.UserId == userId);
+
+        if (student is null)
+        {
+            logger.LogInformation("У пользователя {UserId} нет записи студента.", userId);
+            return null;
+        }
+
+        return mapper.Map<StudentDTO>(student);
+    }
+
     public async Task<int> CreateAsync(StudentDTO studentDto)
     {
         logger.LogInformation("Создание студента для пользователя с id {UserId}.", studentDto.UserId);

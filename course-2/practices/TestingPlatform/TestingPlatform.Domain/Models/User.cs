@@ -18,5 +18,6 @@ namespace TestingPlatform.Domain.Models
         public DateTimeOffset CreatedAt { get; set; }
 
         public Student? Student { get; set; }
+        public List<RefreshToken> RefreshTokens { get; set; } = new();
     }
 }

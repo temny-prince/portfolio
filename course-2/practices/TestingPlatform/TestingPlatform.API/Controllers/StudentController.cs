@@ -1,4 +1,5 @@
 ﻿using AutoMapper;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using TestingPlatform.API.Requests.Student;
 using TestingPlatform.API.Responses;
@@ -8,6 +9,7 @@ using TestingPlatform.Application.Interfaces;
 namespace TestingPlatform.API.Controllers;
 
 [ApiController]
+[Authorize]
 [Route("api/[controller]")]
 public class StudentsController(IStudentRepository studentRepository, IMapper mapper) : ControllerBase
 {
